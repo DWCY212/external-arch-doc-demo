@@ -1,0 +1,4 @@
+interface:
+  display_name: "外挂架构·文档Demo同步"
+  short_description: "外挂架构PRD文档与单文件HTML演示Demo同步生成"
+  default_prompt: "使用 $external-arch-doc-demo 生成外挂架构PRD文档，并同步生成对应的单文件HTML demo。"
