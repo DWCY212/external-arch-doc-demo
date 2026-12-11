@@ -1,7 +1,7 @@
 ---
 name: external-arch-doc-demo
 description: 制作“外挂架构”类产品说明文档，并同步生成与其一一对应的单文件 HTML demo。当需要创建非传统功能清单式 PRD 的外挂架构（Harness / SDD / Ontology）产品文档，需要同时生成或更新“文档与 demo 同源同步”的单文件 HTML 演示，或需要说明外部辅助层（知识、目标、规则、依赖、工具、状态、历史、验证）的规范与可视化时使用。
-allowed-tools: []
+allowed-tools: ["Read", "Write", "Edit", "Bash", "Grep", "Glob"]
 license: MIT
 metadata:
   short-description: 外挂架构PRD文档与单文件HTML演示Demo同步生成
@@ -47,7 +47,7 @@ metadata:
 ```html
 <section data-doc-section="core-idea">
   <h2>核心思想</h2>
-  <p>此处内容与 SKILL.md / 文档“核心思想”章节一一对应。</p>
+  <p>此处内容与文档“核心思想”章节一一对应。</p>
 </section>
 ```
 
@@ -84,13 +84,24 @@ metadata:
 - 一份 Markdown 文档，说明外部辅助层的核心思想与规范。
 - 一个自包含 `demo.html`，章节与文档对应，带 `data-doc-section` 锚点，双击可运行。
 
-## References / See Also
+## 关联资源 / See Also
 
-以下为设计思想参考，按需查阅，无需在交付物中堆砌：
+按需引用，不强制加载，避免增加无关上下文。
 
-- Harness：以外部框架约束与扩展模型的执行环境。
-- SDD（Spec-Driven Development）：以规范驱动实现，规范先行、同步实现。
-- Ontology：以明确、可维护的实体与关系组织知识。
+**相关 Skill**
+
+- `skill-creator`：用于校验与维护本 Skill 的结构，路径见 `$ACODE_HOME/skills/.system/skill-creator`。
+- `frontend-design`、`hallmark`：当需要较高质量 HTML 视觉风格时，按需参考其设计规范。
+
+**相关 MCP Server**
+
+- 本 Skill 输出为单文件 HTML，默认不依赖后端 MCP；如需上线部署，可结合网站发布类 MCP/Skill 使用。
+
+**资源引用**
+
+- 本 Skill 仓库：`https://github.com/DWCY212/external-arch-doc-demo`
+- 本 Skill 文件：`SKILL.md`（主体）、`agents/openai.yaml`（界面元数据）、`README.md`（使用说明）
+- 产物示例：生成的 `demo.html` 与文档放在同一交付目录，保持同源同步。
 
 ## 约束
 
